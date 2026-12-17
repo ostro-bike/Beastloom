@@ -1,0 +1,1 @@
+{"name":"beastloom","version":"0.1.0","private":true,"license":"MIT","type":"module","scripts":{"build":"node build.mjs","start":"node build.mjs --serve","format":"prettier --write *.js *.mjs *.html *.css"},"dependencies":{"three":"0.180.0"},"devDependencies":{"esbuild":"0.25.12","prettier":"3.6.2"}}

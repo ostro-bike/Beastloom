@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Beastloom · Creature Studio</title>
+    <!--STYLE-->
+  </head>
+  <body>
+    <header>
+      <svg
+        width="38"
+        height="38"
+        viewBox="0 0 40 40"
+        fill="none"
+        stroke="#c5ef83"
+        stroke-width="2.6"
+      >
+        <path
+          d="M19 34 7 25 4 6 14 15 20 12 26 15 36 6 33 25 21 34Z M8 18 16 22 20 32 24 22 32 18 M20 12V5"
+        /></svg
+      ><b>Beastloom</b><small>CREATURE STUDIO</small><i></i
+      ><button id="lang">EN</button><button id="load"></button
+      ><input type="file" accept=".glb,.obj,.beast" hidden id="file" /><button
+        id="save"
+      ></button
+      ><button id="export" class="primary"></button>
+    </header>
+    <main>
+      <section id="stage">
+        <div id="hud">
+          <span class="led"></span><strong id="name">Emberwing</strong
+          ><span id="stats"></span>
+        </div>
+        <div id="tools">
+          <button id="bones"></button><button id="home"></button
+          ><button id="side"></button>
+        </div>
+        <div id="status" role="status"></div>
+      </section>
+      <aside>
+        <nav></nav>
+        <article></article>
+      </aside>
+      <footer>
+        <div class="row">
+          <button class="primary" id="play"></button><button id="zero">↤</button
+          ><strong id="clip"></strong><i></i><span id="frame"></span
+          ><button id="key"></button>
+        </div>
+        <div id="track">
+          <div id="ticks"></div>
+          <input
+            type="range"
+            min="0"
+            max="120"
+            value="0"
+            id="time"
+            aria-label="Timeline"
+          />
+        </div>
+      </footer>
+    </main>
+    <!--APP-->
+  </body>
+</html>
